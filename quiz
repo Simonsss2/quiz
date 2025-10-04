@@ -1,0 +1,118 @@
+#include <string>
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    ///ejercicio 1.1///
+    int a= 2,b= 3;
+    float a1= 2.5,b1= 5.5;
+    char text= b;
+    cout<<"numero enteros: "<<a<<" "<<b;
+    cout<<"\nnumero flotantes: "<<a1<<" "<<b1<<"\n";
+    
+    ///ejercicio 1.2////
+    /*La diferencia entre cahr, int y float es que cada uno es usando en aspectos distintos, int es usado en situaciones donde se trabajacon numeros enteros, osea numeros sin decimal, mientras que float es lo contrario, es usado en operaciones o situaciones donde aparecen numeros con decimal, y por ultimo el char se usa para asignar un solo caracter a que para varios caracteres que vendrian siendo una cadena de texto se usa "string", ahora un ejemlo donde usar cada uno, int para trabajar operaciones enteras: int a=3,b=2; a+b=5. luego float usado cuadno aparece un numero con decimal, que en este aso sera "pi" para ayer el area de un circulocon la fromula: pi*r^int32_t*/
+    
+    ///ejercicio 2.1////
+
+    int n1,n2;
+    int suma,resta,mult,divi;
+    cout<<"\ningrese el primer numero: "; cin>>n1;
+    cout<<"\ningrese el segundo numero: "; cin>>n2;
+    suma= n1+n2;
+    resta= n1-n2;
+    mult= n1*n2;
+    if(n2 != 0){
+        cout<<"la division por cero no es valida";
+    }else{
+        divi= n1/n2;
+    }
+    
+    ///ejercicio2.2///
+    /*la diferenci de "!=" y "==" es que "==" se usa cuando se quiere solicitar que ambos numeros sean iguales, mientras que "!=" es para cuando se quiere soicitar que ambos valores sean distintos*/
+    //ejermpl//
+    if(n2 != 0){//usando el e¿parte del ejercicio anterior, aqui buscamos compara que el segundo numero ingresado sea distinto a 0 ya que la division por 0 no es valida
+        cout<<"\nla division por cero no es valida";
+    }else{
+        divi= n1/n2;
+    }
+    ///Ejericico2.3///
+    ///&& se puede usar cuando queremos que dos o mas condiciones sean verdaderas, || es cuando queremos que de dos condiciones o mas aunque alguna sea falsa siempre y cuando tenga una verdadera la respuesta sera verdadera, y ! es para cambiar el valor logico de algo,  
+    int aa= 5,bb= 10,cc= -1;
+    if((a > 0 && b > 5) || !(cc > 0)){
+    cout<<"\nLa condición combinada es verdadera.";
+    }
+    ///Ejercicio 3.1///////
+    int edad;
+    cout<<"\ningrese su edad: "; cin>>edad;
+    if(edad >= 18){
+        cout<<"\neres mayor de edad";
+    }else{
+        cout<<"\neres menor de edad";
+    }
+    
+    ///Ejercicio3.2///
+    ///el condicional "else if" funciona para como segunda condicion siempre y cuando no sea la ultima, ya que en caso de ser la ultima condicion se usa "else", aunque hay excepciones
+    int p=3;
+    if(3 < 0){
+        cout<<"\nel numero es negativo";
+    }else if(3 > 0){
+        cout<<"\nel numero es positivo";
+    }else{
+        cout<<"\nel numero es 0";
+    }
+    ///ejercicio4.1///////
+    for(int i=0; i <= 10; i++){
+        cout<<i;
+    }
+    
+    ///ejercicio 4.2//////
+    int nu= 10;
+
+    while(nu >= 1){
+        cout<<"\n"<<nu;
+        nu--;
+    }
+    //////ejercicio 4.3//////
+    int num1= 2;
+
+    do{
+        cout<<num1<<" ";
+        num1 += 2;          
+    }while(num1 <= 20);
+    
+    ////ejercicio5.1///////
+    int numeros[5];
+
+    cout<<"ingresa 5 números enteros: ";
+    for(int i= 0; i < 5; i++){
+        cout<<"numero "<<i + 1<<": "; cin>>numeros[i];
+    }
+    cout << "\nLos números ingresados son: ";
+    for(int i= 0; i < 5; i++){
+        cout<<i + 1<<": "<<numeros[i];
+    }
+    ////ejercicio 5.2////
+    ///un array bidimensional es un arreglo de dos dimensiones que se organiza en filas y columnas y la froma de acceder a uno de sus valores se dice el numero de laa fila y de la columnas
+    
+    
+    
+    ///ejercicio 5.3//////
+    int matriz[3][3]={
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+    };
+    int suma1= 0;
+
+    for(int i = 0; i < 3; i++){
+        for(int j = 0; j < 3; j++){
+            suma1 += matriz[i][j];
+        }
+    }
+
+    cout<<"La suma de todos los elementos de la matriz es: "<<suma1;
+    
+}
